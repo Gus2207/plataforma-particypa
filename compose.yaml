@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: particypa
+      POSTGRES_PASSWORD: particypa_local
+      POSTGRES_DB: particypa
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      - dados:/var/lib/postgresql/data
+      - ./backend/sql/local-test-db.sql:/docker-entrypoint-initdb.d/01-test-db.sql:ro
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -h 127.0.0.1 -U particypa -d particypa']
+      interval: 2s
+      timeout: 5s
+      retries: 15
+volumes:
+  dados:

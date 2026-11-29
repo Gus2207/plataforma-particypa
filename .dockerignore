@@ -1,0 +1,8 @@
+node_modules
+frontend/dist
+.env*
+!.env.example
+.git
+1bim
+docs
+trab-final-UC003
