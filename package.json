@@ -1,0 +1,30 @@
+{
+  "name": "particypa-uc003",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "vite build frontend",
+    "start": "node --env-file-if-exists=.env backend/src/server.js",
+    "db:init": "node --env-file-if-exists=.env backend/scripts/init-db.js",
+    "test": "node --env-file-if-exists=.env --test backend/test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router": "^7.9.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0"
+  }
+}
