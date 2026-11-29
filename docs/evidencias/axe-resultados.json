@@ -1,0 +1,32 @@
+[
+  {
+    "tela": "Login",
+    "versao": "4.14.1",
+    "violacoes": [],
+    "verificacoes": 14
+  },
+  {
+    "tela": "Eventos",
+    "versao": "4.14.1",
+    "violacoes": [],
+    "verificacoes": 22
+  },
+  {
+    "tela": "Formulário com erro",
+    "versao": "4.14.1",
+    "violacoes": [],
+    "verificacoes": 27
+  },
+  {
+    "tela": "Inscrição confirmada",
+    "versao": "4.14.1",
+    "violacoes": [],
+    "verificacoes": 19
+  },
+  {
+    "tela": "Inscrição pendente no celular",
+    "versao": "4.14.1",
+    "violacoes": [],
+    "verificacoes": 15
+  }
+]
